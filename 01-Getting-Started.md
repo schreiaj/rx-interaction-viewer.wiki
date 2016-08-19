@@ -7,4 +7,4 @@ If you edit the content of the <div> tags to say "Hello World" your browser will
 **More In Depth Stuff Here (Here There Be Dragons)**
 > Facebook has a decent enough explanation of it (https://facebook.github.io/react/docs/jsx-in-depth.html) and there's another, probably less documentation-y (https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918#.oi7tmynym) Just read up to the JSX Event Handlers are NOT like HTML \`onClick\` Handlers section. After that gets into stuff that's beyond the scope of what we're talking about here. I mean, read it if you want, I thought it was a useful read, but some of it might get confusing.
 
- ** (End Dragons) **
+ **(End Dragons)**
