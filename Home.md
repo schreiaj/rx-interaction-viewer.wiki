@@ -11,3 +11,6 @@ npm start
 ```
 
 Everything is set up for you, now it's just coding. Your stuff will live-reload when you change things. If you want to see what you're building just checkout master and run `npm install` then `npm start`
+
+
+If at any point you get stuck and just want to move on, the steps each have a tagged  commit you can check out, each step page will have the name of the tag you can check out to jump to a safe place right before that particular page of instructions. 
