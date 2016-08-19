@@ -1,4 +1,4 @@
-### Step 1 - Rendering Some Content
+### Step 1 - Rendering Some Content (001.Start)
 
 Step 1 is to render some content that's not simply React Starter. Let's do something more useful, like "Hello World"
 
