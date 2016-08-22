@@ -6,4 +6,4 @@
 
 [[03 Object Access]]
 
-[[Separate Components (004)]]
+[[04 Separate Components]]
