@@ -235,8 +235,8 @@ render() {
 	// Insert medicines from above here, omitted line for readability
 	return (
 		<ul className="list-group">
-			{medicines.map((med) => {
-				return <Medicine med={med}>
+			{medicines.map((med, i) => {
+				return <Medicine key={i} med={med}>
 			})}
 		</ul>
 	);
