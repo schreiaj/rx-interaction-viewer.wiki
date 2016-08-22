@@ -5,3 +5,5 @@
 [[02 Looping]]
 
 [[03 Object Access]]
+
+[[Separate Components (004)]]
